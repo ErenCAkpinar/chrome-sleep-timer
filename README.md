@@ -1,5 +1,7 @@
 # 🌙 Chrome Sleep Timer · Uyku Zamanlayıcı
 
+[![test](https://github.com/ErenCAkpinar/chrome-sleep-timer/actions/workflows/test.yml/badge.svg)](https://github.com/ErenCAkpinar/chrome-sleep-timer/actions/workflows/test.yml)
+
 A Spotify-style sleep timer for Chrome. When the time is up it fades the sound out, pauses every
 video and audio player in all tabs, and puts your Mac to sleep.
 
