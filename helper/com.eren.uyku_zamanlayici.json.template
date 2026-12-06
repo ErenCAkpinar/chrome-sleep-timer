@@ -1,0 +1,7 @@
+{
+  "name": "com.eren.uyku_zamanlayici",
+  "description": "Uyku Zamanlayıcı: Mac'i uyutma yardımcısı",
+  "path": "__HOST_PATH__",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://kmochbkkboenioinkkoldeogplbdalii/"]
+}

@@ -1,0 +1,7 @@
+# Eklentinin özel anahtarı: asla paylaşma (ID sadece manifest'teki açık anahtardan gelir)
+tools/extension_key.pem
+*.pem
+
+.DS_Store
+node_modules/
+*.log

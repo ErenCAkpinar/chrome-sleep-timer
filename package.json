@@ -1,0 +1,14 @@
+{
+  "name": "uyku-zamanlayici",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "description": "Spotify-style sleep timer for Chrome: fades out, pauses all media and puts the Mac to sleep",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ErenCAkpinar/chrome-sleep-timer.git"
+  }
+}

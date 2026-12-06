@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Uyku Zamanlayıcı</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="22" height="22">
+    <h1>Uyku Zamanlayıcı</h1>
+  </header>
+
+  <section id="idle">
+    <p class="label">Ne kadar sonra dursun?</p>
+    <div class="presets">
+      <button type="button" data-min="15">15 dk</button>
+      <button type="button" data-min="30">30 dk</button>
+      <button type="button" data-min="45">45 dk</button>
+      <button type="button" data-min="60">1 sa</button>
+      <button type="button" data-min="90">1,5 sa</button>
+      <button type="button" data-min="120">2 sa</button>
+    </div>
+
+    <form id="customForm" class="row">
+      <label for="customMin">Özel</label>
+      <div class="field">
+        <input id="customMin" type="number" min="1" max="600" step="1" inputmode="numeric" placeholder="37" required>
+        <span class="suffix">dk</span>
+      </div>
+      <button type="submit" class="go">Başlat</button>
+    </form>
+
+    <form id="clockForm" class="row">
+      <label for="clockTime">Saat</label>
+      <div class="field">
+        <input id="clockTime" type="time" required>
+      </div>
+      <button type="submit" class="go">Başlat</button>
+    </form>
+  </section>
+
+  <section id="active" hidden>
+    <p class="label">Video şu kadar sonra duracak</p>
+    <div id="countdown">00:00</div>
+    <p id="endsAt"></p>
+    <p id="status" class="muted"></p>
+    <button type="button" id="cancel">İptal et</button>
+  </section>
+
+  <p id="error" role="alert" hidden></p>
+
+  <label class="toggle">
+    <input id="sleepMac" type="checkbox" checked>
+    <span>Süre dolunca Mac'i de uyut</span>
+  </label>
+
+  <div id="hostWarn" hidden>
+    Mac uyutma yardımcısı kurulu değil; şimdilik sadece video durur. Kurmak için proje klasöründe Terminal'de:
+    <code>bash helper/install.sh</code>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
